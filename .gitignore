@@ -1,28 +1,39 @@
-*.class
-*.cls
-*.abcl
-*.cache
-Makefile
-abcl
-classes.stamp
-config.log
-config.status
-config.status.lineno
-j
-!j/
-j.bat
-j.jar
-src/Makefile
-src/gnu/regexp/Makefile
-src/jpty/Makefile
-src/jpty/jpty
-src/org/armedbear/j/Makefile
-src/org/armedbear/j/build
-src/org/armedbear/j/jdb/Makefile
-src/org/armedbear/j/mail/Makefile
-src/org/armedbear/j/version
-src/org/armedbear/lisp/Makefile
-src/org/armedbear/lisp/build
-src/org/armedbear/lisp/libabcl.so
-src/org/armedbear/lisp/native.h
-src/org/armedbear/lisp/java/awt/Makefile
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
